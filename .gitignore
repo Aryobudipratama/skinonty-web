@@ -1,0 +1,13 @@
+# Konfigurasi sensitif lokal
+.env
+config/database.php
+
+# Folder dependencies & IDE
+node_modules/
+vendor/
+.vscode/
+.idea/
+
+# File sementara sistem operasi
+.DS_Store
+Thumbs.db
